@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+/data
+/samples
+/docs
+.DS_Store

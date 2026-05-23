@@ -1,0 +1,27 @@
+import { DraftPair } from "../types";
+
+export const sampleMeeting10Pairs: DraftPair[] = [
+  { id: "sample-24", arabic: "בלאש", hebrew: "בלי, לא צריך" },
+  { id: "sample-25", arabic: "בנאי", hebrew: "בונה" },
+  { id: "sample-26", arabic: "שרט", hebrew: "תנאי" },
+  { id: "sample-27", arabic: "תג'ארה", hebrew: "מסחר" },
+  { id: "sample-28", arabic: "תאג'ר ר תג'אר", hebrew: "סוחר ר סוחרים" },
+  { id: "sample-29", arabic: "מסאמיר", hebrew: "מסמרים" },
+  { id: "sample-30", arabic: "פהים", hebrew: "חכם" },
+  { id: "sample-31", arabic: "מא בח'אף", hebrew: "לא מפחד" },
+  { id: "sample-32", arabic: "מתעקל", hebrew: "נבון" },
+  { id: "sample-33", arabic: "בלאש", hebrew: "חינם" },
+  { id: "sample-34", arabic: "מחל", hebrew: "מקום" },
+  { id: "sample-35", arabic: "דרג'", hebrew: "מדרגות" },
+  { id: "sample-36", arabic: "מלאבס", hebrew: "בגדים" },
+  { id: "sample-37", arabic: "לסא", hebrew: "עדיין" },
+  { id: "sample-38", arabic: "תח'קיק", hebrew: "חקירה" },
+  { id: "sample-39", arabic: "כתיר", hebrew: "הרבה" },
+  { id: "sample-40", arabic: "ערף", hebrew: "ידע" },
+  { id: "sample-41", arabic: "לחק", hebrew: "השיג" },
+  { id: "sample-42", arabic: "בעיד", hebrew: "רחוק" },
+  { id: "sample-43", arabic: "פאת", hebrew: "נכנס" },
+  { id: "sample-44", arabic: "לאקא", hebrew: "מצא" },
+  { id: "sample-45", arabic: "מתאח'ר", hebrew: "מאוחר" },
+  { id: "sample-46", arabic: "ימכן", hebrew: "אולי" },
+];
